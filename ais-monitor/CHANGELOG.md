@@ -1,3 +1,6 @@
+## 1.21.1
+The Listen controls in the Bridge view are now a row above the 3D view, so they no longer cover the compass, speed and the rest of the HUD. [ais-monitor v1.21.1](https://github.com/jchisholm59/ais-monitor/releases/tag/v1.21.1).
+
 ## 1.21.0
 Tides at harbour towns the tide model counts as land (e.g. Greenock): it now uses the nearest water within 15 km, and the Tides tab says so ("model point 7 km W of here"). [ais-monitor v1.21.0](https://github.com/jchisholm59/ais-monitor/releases/tag/v1.21.0).
 

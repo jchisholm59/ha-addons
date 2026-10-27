@@ -1,3 +1,6 @@
+## 1.16.2
+The Listen controls in the Cockpit view are now a row above the 3D view, so they no longer cover the altitude tape and the rest of the HUD. [adsb-monitor v1.16.2](https://github.com/jchisholm59/adsb-monitor/releases/tag/v1.16.2).
+
 ## 1.16.1
 With `sdr_url` set but no channels, the Listen panel now shows how to add them (`sdr_channels`) instead of not appearing. [adsb-monitor v1.16.1](https://github.com/jchisholm59/adsb-monitor/releases/tag/v1.16.1).
 
