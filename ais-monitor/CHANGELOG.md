@@ -1,3 +1,6 @@
+## 1.21.2
+The Listen panel now escapes the receiver URL and the channel names before putting them into its markup (HACS review). [ais-monitor v1.21.2](https://github.com/jchisholm59/ais-monitor/releases/tag/v1.21.2).
+
 ## 1.21.1
 The Listen controls in the Bridge view are now a row above the 3D view, so they no longer cover the compass, speed and the rest of the HUD. [ais-monitor v1.21.1](https://github.com/jchisholm59/ais-monitor/releases/tag/v1.21.1).
 

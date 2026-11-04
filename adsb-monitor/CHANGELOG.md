@@ -1,3 +1,6 @@
+## 1.16.3
+The Listen panel now escapes the receiver URL and the channel names before putting them into its markup (HACS review). [adsb-monitor v1.16.3](https://github.com/jchisholm59/adsb-monitor/releases/tag/v1.16.3).
+
 ## 1.16.2
 The Listen controls in the Cockpit view are now a row above the 3D view, so they no longer cover the altitude tape and the rest of the HUD. [adsb-monitor v1.16.2](https://github.com/jchisholm59/adsb-monitor/releases/tag/v1.16.2).
 
