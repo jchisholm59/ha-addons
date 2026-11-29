@@ -4,6 +4,9 @@ Watches your PiAware (or any dump1090-fa with SkyAware, or readsb/tar1090) aroun
 
 - **Planes** in HA's sidebar: live map with range rings and trails, aircraft list, flight details, coverage history, a
   **3D cockpit** for any aircraft (green HUD, banking in turns, ILS-style approach guidance on final) and SkyAware itself.
+- **Local Airport**: a running log of your airport's arrivals and departures as the receiver sees them (flight number,
+  airline, where from / to, type, registration, runway), by hour, day, month or year, filterable, busiest first, and
+  the **regular schedule** per airline worked out from it. Optionally with 90 days of history from OpenSky.
 - **Phone alerts**: emergency squawks, military aircraft and helicopters nearby, **every arrival** at your airport ("on
   final RWY 23", then "landed", with a photo of the airframe), watched flights.
 
@@ -17,7 +20,10 @@ The receiver doesn't have to be this machine: the add-on reads it over the netwo
 | `piaware` | Your PiAware / dump1090-fa address, e.g. `http://192.168.1.50` (ignored with an aggregator) |
 | `radius_nm` | With an aggregator: the area's radius, up to 250 nm (default 100) |
 | `skyaware_path` | Where SkyAware is served on it (`/skyaware/` for PiAware; `/tar1090/` for tar1090) |
-| `airport` | Your airport's ICAO code (e.g. `KBOS`, `EGLL`, `CYHZ`) for arrival and watched-flight alerts. Blank: none |
+| `airport` | Your airport's ICAO code (e.g. `KBOS`, `EGLL`, `CYHZ`) for arrival and watched-flight alerts and the Local Airport tab (where you can also change it). Blank: none |
+| `tz` | Optional: your airport's time zone (e.g. `America/Halifax`) for the Local Airport tab's hours, days and schedule and for alert times. Blank: UTC |
+| `opensky_client_id`, `opensky_client_secret` | Optional: a free [OpenSky Network](https://opensky-network.org) API client (My OpenSky → Account → API client), to fill the Local Airport tab with the 90 days before the add-on started logging |
+| `opensky_days` | Optional: how far back that history goes (default 90, up to 365) |
 | `ha_webhook` | Webhook for phone alerts through HA, e.g. `http://homeassistant:8123/api/webhook/<your-id>` (see below) |
 | `ntfy_url` | Or/also [ntfy](https://ntfy.sh): a topic URL with a long random name, e.g. `https://ntfy.sh/planes-7f3k9q` |
 | `ntfy_token`, `dashboard_url` | Optional: a token for a protected ntfy server; the page an ntfy alert opens |
@@ -49,5 +55,5 @@ open the page directly from another device, set a host port for `7100/tcp` under
 `urls` are then `http://<ha-address>:7100`.
 
 ## Data
-Settings, coverage history, the alert log and the downloaded aircraft database live in the add-on's storage: they
+Settings, coverage history, the alert log, the airport logs and the downloaded aircraft database live in the add-on's storage: they
 survive updates and are included in HA backups.

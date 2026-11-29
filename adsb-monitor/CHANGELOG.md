@@ -1,3 +1,9 @@
+## 1.18.0
+The **Local Airport** tab can start with months of history: set `opensky_client_id` / `opensky_client_secret` (a free OpenSky Network API client) and it fills in the `opensky_days` (90) days before the add-on started logging. [adsb-monitor v1.18.0](https://github.com/jchisholm59/adsb-monitor/releases/tag/v1.18.0).
+
+## 1.17.0
+New **Local Airport** tab: your airport's arrivals and departures as the receiver sees them, by hour / day / month / year, filterable by airline, flight, airport, type or registration, busiest first, and the regular **schedule** per airline worked out from the log. Change the airport on the tab. New option `tz` (the airport's time zone, also used for alert times). [adsb-monitor v1.17.0](https://github.com/jchisholm59/adsb-monitor/releases/tag/v1.17.0).
+
 ## 1.16.5
 Routes come from adsb.im again (position-checked, more regional flights than adsbdb): the monitor batches them every 30 s with the contact User-Agent adsb.im now requires; new optional `routes_contact`. adsbdb fills the gaps. [adsb-monitor v1.16.5](https://github.com/jchisholm59/adsb-monitor/releases/tag/v1.16.5).
 

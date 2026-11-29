@@ -1,5 +1,5 @@
 name: ADS-B Monitor
-version: "1.16.5"
+version: "1.18.0"
 slug: adsb_monitor
 description: "Your PiAware / dump1090-fa receiver as a dashboard (map, flights, coverage, 3D cockpit with HUD) and phone alerts."
 url: https://github.com/jchisholm59/adsb-monitor
@@ -44,6 +44,10 @@ schema:
   admin_password: password?
   cesium_token: password?
   routes_contact: str?
+  tz: str?
+  opensky_client_id: str?
+  opensky_client_secret: password?
+  opensky_days: int(0,365)?
   sdr_url: str?
   sdr_channels: str?
   card_options: str?
