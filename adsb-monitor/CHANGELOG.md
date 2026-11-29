@@ -1,3 +1,6 @@
+## 1.19.0
+With the OpenSky options set, the Local Airport tab also gets, each morning, the previous day's arrivals and departures your receiver missed (light aircraft low near the field, flights with no known route, any downtime); ones already logged are skipped. [adsb-monitor v1.19.0](https://github.com/jchisholm59/adsb-monitor/releases/tag/v1.19.0).
+
 ## 1.18.0
 The **Local Airport** tab can start with months of history: set `opensky_client_id` / `opensky_client_secret` (a free OpenSky Network API client) and it fills in the `opensky_days` (90) days before the add-on started logging. [adsb-monitor v1.18.0](https://github.com/jchisholm59/adsb-monitor/releases/tag/v1.18.0).
 

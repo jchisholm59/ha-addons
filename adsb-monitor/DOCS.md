@@ -22,7 +22,7 @@ The receiver doesn't have to be this machine: the add-on reads it over the netwo
 | `skyaware_path` | Where SkyAware is served on it (`/skyaware/` for PiAware; `/tar1090/` for tar1090) |
 | `airport` | Your airport's ICAO code (e.g. `KBOS`, `EGLL`, `CYHZ`) for arrival and watched-flight alerts and the Local Airport tab (where you can also change it). Blank: none |
 | `tz` | Optional: your airport's time zone (e.g. `America/Halifax`) for the Local Airport tab's hours, days and schedule and for alert times. Blank: UTC |
-| `opensky_client_id`, `opensky_client_secret` | Optional: a free [OpenSky Network](https://opensky-network.org) API client (My OpenSky → Account → API client), to fill the Local Airport tab with the 90 days before the add-on started logging |
+| `opensky_client_id`, `opensky_client_secret` | Optional: a free [OpenSky Network](https://opensky-network.org) API client (My OpenSky → Account → API client), to fill the Local Airport tab with the 90 days before the add-on started logging, and each morning with the flights your receiver missed the day before |
 | `opensky_days` | Optional: how far back that history goes (default 90, up to 365) |
 | `ha_webhook` | Webhook for phone alerts through HA, e.g. `http://homeassistant:8123/api/webhook/<your-id>` (see below) |
 | `ntfy_url` | Or/also [ntfy](https://ntfy.sh): a topic URL with a long random name, e.g. `https://ntfy.sh/planes-7f3k9q` |
