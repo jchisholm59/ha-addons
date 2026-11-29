@@ -7,6 +7,9 @@ Keeps one connection to [aisstream.io](https://aisstream.io) (a free AIS feed; n
   bridge view** from any vessel.
 - **Harbour alerts**: warships and cruise ships (optionally Coast Guard) **entering and leaving** a harbour, with a
   photo of the ship; **tide alerts** before high and/or low tide. By Home Assistant, ntfy and/or email.
+- **Port** tab: a log of the port calls at your home port (arrival, berth, anchorage wait, time alongside, departure,
+  previous and next port), its numbers by hour, day, month and year, and the regular services and cruise calendar
+  worked out from it. The log starts when the add-on does (there's no free archive of past AIS positions).
 
 ## Configuration
 | Option | |
@@ -25,6 +28,9 @@ Keeps one connection to [aisstream.io](https://aisstream.io) (a free AIS feed; n
 | `cesium_token` | Optional: a Cesium ion token (`assets:read`) for the Bridge view, for everyone using the dashboard, guests included |
 | `worldtides_key` | Optional: a [WorldTides](https://www.worldtides.info) API key for the Tides tab's places outside Canada and the US (else the free Open-Meteo tide model) |
 | `sdr_url`, `sdr_channels` | Optional: a **Listen** panel (marine VHF) from a [Pi-SDR](https://github.com/jchisholm59/Pi-SDR) receiver: its address (e.g. `192.168.1.30:8073`) and channels as `Name:MHz;...`, `:noscan` to leave one out of Scan, all within about 6 MHz, e.g. `Ch 16:156.8;Ch 12:156.6;WX 21B:161.65:noscan`. Blank: channels 16, 13, 12 and 14. Your browser plays the audio straight from the receiver, so it must be able to reach it: away from home, e.g. over Tailscale. A plain-http receiver only works when Home Assistant itself is opened over http |
+| `home_port_name`, `home_port_lat`, `home_port_lon`, `home_port_radius_nm` | Optional: the Port tab's port (default: the first of `locations`) and its area in nm (default 6; Halifax 9) |
+| `home_port_berths`, `home_port_anchorages` | Optional: `Name:lat,lon,metres;...`, a circle around each terminal or anchorage (Halifax's are built in) |
+| `home_port_codes`, `home_port_cruisemapper` | Optional: the UN/LOCODEs ships use for the port in their AIS destination (e.g. `CAHAL`); CruiseMapper's port number for the cruise calendar (blank: looked up by name; `off`: none) |
 | `card_options` | Optional card options as JSON, e.g. `{"title": "Harbour", "n": 30}` |
 
 ### Phone alerts through Home Assistant
@@ -46,5 +52,5 @@ open the page from another device, set a host port for `7110/tcp` under **Networ
 `http://<ha-address>:7110`.
 
 ## Data
-Known vessels, locations, settings, the alert log and cached ship photos live in the add-on's storage: they survive
+Known vessels, locations, settings, the alert log, the port-call log and cached ship photos live in the add-on's storage: they survive
 updates and are included in HA backups.

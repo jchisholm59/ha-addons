@@ -1,3 +1,6 @@
+## 1.22.0
+New **Port** tab: every port call at your home port is logged (arrived, berth and anchorage wait, time alongside, departed, previous and next port from the AIS destinations, the line where the ship's name tells it), with the numbers by hour, day, month and year, busiest-first tables, and a Schedule view: ships heading here by their AIS ETA, liner services (a line's calls on the same weekday), ships that keep coming back, and a cruise calendar beside CruiseMapper's published schedule. New optional `home_port_*` options. [ais-monitor v1.22.0](https://github.com/jchisholm59/ais-monitor/releases/tag/v1.22.0).
+
 ## 1.21.2
 The Listen panel now escapes the receiver URL and the channel names before putting them into its markup (HACS review). [ais-monitor v1.21.2](https://github.com/jchisholm59/ais-monitor/releases/tag/v1.21.2).
 

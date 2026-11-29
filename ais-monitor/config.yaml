@@ -1,7 +1,7 @@
 name: AIS Monitor
-version: "1.21.2"
+version: "1.22.0"
 slug: ais_monitor
-description: "Ships near places you choose, live from AIS (aisstream.io): map, vessel details, 3D bridge view, harbour arrival and departure alerts, tide alerts."
+description: "Ships near places you choose, live from AIS (aisstream.io): map, vessel details, 3D bridge view, harbour arrival and departure alerts, tide alerts, a port-call log with regular services."
 url: https://github.com/jchisholm59/ais-monitor
 arch:
   - aarch64
@@ -45,4 +45,12 @@ schema:
   worldtides_key: password?
   sdr_url: str?
   sdr_channels: str?
+  home_port_name: str?
+  home_port_lat: float?
+  home_port_lon: float?
+  home_port_radius_nm: float(0.5,50)?
+  home_port_berths: str?
+  home_port_anchorages: str?
+  home_port_codes: str?
+  home_port_cruisemapper: str?
   card_options: str?
