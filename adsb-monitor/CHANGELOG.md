@@ -1,3 +1,6 @@
+## 1.19.1
+Correct airline names and flight numbers on the Local Airport tab (from Virtual Radar Server's airline table: PAL Airlines, Air Canada Rouge, Provincial Airlines and many charter carriers were wrong or missing). [adsb-monitor v1.19.1](https://github.com/jchisholm59/adsb-monitor/releases/tag/v1.19.1).
+
 ## 1.19.0
 With the OpenSky options set, the Local Airport tab also gets, each morning, the previous day's arrivals and departures your receiver missed (light aircraft low near the field, flights with no known route, any downtime); ones already logged are skipped. [adsb-monitor v1.19.0](https://github.com/jchisholm59/adsb-monitor/releases/tag/v1.19.0).
 
