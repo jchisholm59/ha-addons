@@ -1,3 +1,6 @@
+## 1.19.2
+The Local Airport tab's header says "records since" (OpenSky history included). [adsb-monitor v1.19.2](https://github.com/jchisholm59/adsb-monitor/releases/tag/v1.19.2).
+
 ## 1.19.1
 Correct airline names and flight numbers on the Local Airport tab (from Virtual Radar Server's airline table: PAL Airlines, Air Canada Rouge, Provincial Airlines and many charter carriers were wrong or missing). [adsb-monitor v1.19.1](https://github.com/jchisholm59/adsb-monitor/releases/tag/v1.19.1).
 
