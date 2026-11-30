@@ -1,3 +1,6 @@
+## 1.19.3
+Clearer messages when something older is answering: the Local Airport tab says the server has no airport requests (instead of "None within 300 nm" / "No airport in OurAirports"), and a taken port is named in the log. [adsb-monitor v1.19.3](https://github.com/jchisholm59/adsb-monitor/releases/tag/v1.19.3).
+
 ## 1.19.2
 The Local Airport tab's header says "records since" (OpenSky history included). [adsb-monitor v1.19.2](https://github.com/jchisholm59/adsb-monitor/releases/tag/v1.19.2).
 
