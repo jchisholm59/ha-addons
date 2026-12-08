@@ -1,3 +1,6 @@
+## 1.23.2
+3D views: tugs and LNG carriers no longer sit low in the water (every ship model was measured; these two joined the tanker in needing a lift). [ais-monitor v1.23.2](https://github.com/jchisholm59/ais-monitor/releases/tag/v1.23.2).
+
 ## 1.23.1
 3D Bridge and Follow views: tankers no longer sit awash (their model now has about 4 m of freeboard), and a ship at a berth no longer takes its water level from the quay, the cranes or the real ship in Google's 3D tiles (which put a container ship's bridge view up among the cranes). [ais-monitor v1.23.1](https://github.com/jchisholm59/ais-monitor/releases/tag/v1.23.1).
 
