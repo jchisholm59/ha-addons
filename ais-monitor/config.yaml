@@ -1,5 +1,5 @@
 name: AIS Monitor
-version: "1.23.2"
+version: "1.24.0"
 slug: ais_monitor
 description: "Ships near places you choose, live from AIS (Open Waters; no receiver needed): map, vessel details, 3D bridge view, harbour arrival and departure alerts, tide alerts, a port-call log with regular services."
 url: https://github.com/jchisholm59/ais-monitor

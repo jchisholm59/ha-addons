@@ -1,3 +1,6 @@
+## 1.24.0
+3D views: ships are drawn where they really are. An AIS position is the GPS antenna's, often near the stern, and the hull used to be centred on it (a 177 m bulk carrier came out 66 m too far aft); now the hull is placed around the antenna's real spot from the ship's own reported dimensions. [ais-monitor v1.24.0](https://github.com/jchisholm59/ais-monitor/releases/tag/v1.24.0).
+
 ## 1.23.2
 3D views: tugs and LNG carriers no longer sit low in the water (every ship model was measured; these two joined the tanker in needing a lift). [ais-monitor v1.23.2](https://github.com/jchisholm59/ais-monitor/releases/tag/v1.23.2).
 
