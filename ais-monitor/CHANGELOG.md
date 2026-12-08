@@ -1,3 +1,6 @@
+## 1.23.0
+**aisstream.io shuts down on 31 December 2026**, so the add-on now uses [Open Waters AIS](https://openwaters.io/ais/), which speaks the same format. Get a free token at [openwaters.io/ais/token](https://openwaters.io/ais/token/) (one click, no account), put it in the new **`ais_key`** option and restart. Your `aisstream_key` keeps working until the shutdown. A personal token covers up to 400 square degrees: plenty for a coast's harbours, but not `worldwide` (the add-on then uses your locations' areas and says so). [ais-monitor v1.23.0](https://github.com/jchisholm59/ais-monitor/releases/tag/v1.23.0).
+
 ## 1.22.0
 New **Port** tab: every port call at your home port is logged (arrived, berth and anchorage wait, time alongside, departed, previous and next port from the AIS destinations, the line where the ship's name tells it), with the numbers by hour, day, month and year, busiest-first tables, and a Schedule view: ships heading here by their AIS ETA, liner services (a line's calls on the same weekday), ships that keep coming back, and a cruise calendar beside CruiseMapper's published schedule. New optional `home_port_*` options. [ais-monitor v1.22.0](https://github.com/jchisholm59/ais-monitor/releases/tag/v1.22.0).
 

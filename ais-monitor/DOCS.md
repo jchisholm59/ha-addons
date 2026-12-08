@@ -1,6 +1,10 @@
 # AIS Monitor
 
-Keeps one connection to [aisstream.io](https://aisstream.io) (a free AIS feed; no receiver needed) and gives you:
+Keeps one connection to [Open Waters AIS](https://openwaters.io/ais/) (a free AIS feed; no receiver needed) and gives you:
+
+> **aisstream.io shuts down on 31 December 2026.** Get a free Open Waters token at
+> [openwaters.io/ais/token](https://openwaters.io/ais/token/) (one click, no account), paste it into `ais_key` and
+> restart the add-on. An `aisstream_key` keeps working until the shutdown.
 
 - **Ships** in HA's sidebar: the vessels closest to places you choose, on a map, in a list and one at a time (classed as
   military, government, commercial, service, fishing or private), 43 historic wrecks with their stories, and a **3D
@@ -14,14 +18,15 @@ Keeps one connection to [aisstream.io](https://aisstream.io) (a free AIS feed; n
 ## Configuration
 | Option | |
 |---|---|
-| `aisstream_key` | Your aisstream.io API key: sign in at aisstream.io, then *API Keys*. One key per running monitor |
+| `ais_key` | Your Open Waters token (`ak1…`), from [openwaters.io/ais/token](https://openwaters.io/ais/token/). One token per running monitor. A personal token covers up to 400 square degrees (e.g. 20° × 20°) |
+| `aisstream_key` | Older installs: an aisstream.io key, used until aisstream shuts down on 31 December 2026 when `ais_key` is empty |
 | `locations` | Places to watch, `Name:lat,lon;Name:lat,lon`; the first is the default. You can add more later in the dashboard |
 | `ha_webhook` | Webhook for phone alerts through HA, e.g. `http://homeassistant:8123/api/webhook/<your-id>` (see below) |
 | `ntfy_url` | Or/also [ntfy](https://ntfy.sh): a topic URL with a long random name |
 | `ntfy_token`, `dashboard_url` | Optional: a token for a protected ntfy server; the page an ntfy alert opens |
 | `gmail_user`, `gmail_password`, `gmail_recipient` | Optional: email alerts through Gmail: your address, a Gmail [app password](https://myaccount.google.com/apppasswords) (not your account password) and who gets them (default: yourself). Pick which alerts are emailed under **Send by** on the Alerts tab |
 | `location_radius_nm` | Optional: AIS is received for a box this size around each location (default 40) |
-| `worldwide` | Optional: receive every vessel aisstream has (~6.5 GB/day download, more memory) |
+| `worldwide` | Optional: receive every vessel the feed has (~6.5 GB/day download, more memory). Needs a key without an area limit: with a personal Open Waters token the add-on uses your locations' areas instead |
 | `area_lat`, `area_lon`, `area_radius_nm` | Optional wider area to receive as well |
 | `alert_radius_nm`, `closest` | Optional: starting harbour circle (nm); how many closest vessels to list |
 | `admin_password` | Optional: share the dashboard's port with guests who can look but not change anything; you sign in on the Alerts tab. The sidebar panel (through Home Assistant) is always signed in |

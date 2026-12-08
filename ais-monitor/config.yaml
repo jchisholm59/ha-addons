@@ -1,7 +1,7 @@
 name: AIS Monitor
-version: "1.22.0"
+version: "1.23.0"
 slug: ais_monitor
-description: "Ships near places you choose, live from AIS (aisstream.io): map, vessel details, 3D bridge view, harbour arrival and departure alerts, tide alerts, a port-call log with regular services."
+description: "Ships near places you choose, live from AIS (Open Waters; no receiver needed): map, vessel details, 3D bridge view, harbour arrival and departure alerts, tide alerts, a port-call log with regular services."
 url: https://github.com/jchisholm59/ais-monitor
 arch:
   - aarch64
@@ -19,12 +19,13 @@ ports:
 ports_description:
   7110/tcp: Dashboard and API for other browsers and the Lovelace card (optional; the sidebar panel works without it)
 options:
-  aisstream_key: ""
+  ais_key: ""
   locations: "Halifax Harbour:44.635,-63.555"
   ha_webhook: ""
   ntfy_url: ""
 schema:
-  aisstream_key: password
+  ais_key: password?
+  aisstream_key: password?
   locations: str
   ha_webhook: str
   ntfy_url: str
