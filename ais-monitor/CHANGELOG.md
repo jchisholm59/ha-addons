@@ -1,3 +1,6 @@
+## 1.23.1
+3D Bridge and Follow views: tankers no longer sit awash (their model now has about 4 m of freeboard), and a ship at a berth no longer takes its water level from the quay, the cranes or the real ship in Google's 3D tiles (which put a container ship's bridge view up among the cranes). [ais-monitor v1.23.1](https://github.com/jchisholm59/ais-monitor/releases/tag/v1.23.1).
+
 ## 1.23.0
 **aisstream.io shuts down on 31 December 2026**, so the add-on now uses [Open Waters AIS](https://openwaters.io/ais/), which speaks the same format. Get a free token at [openwaters.io/ais/token](https://openwaters.io/ais/token/) (one click, no account), put it in the new **`ais_key`** option and restart. Your `aisstream_key` keeps working until the shutdown. A personal token covers up to 400 square degrees: plenty for a coast's harbours, but not `worldwide` (the add-on then uses your locations' areas and says so). [ais-monitor v1.23.0](https://github.com/jchisholm59/ais-monitor/releases/tag/v1.23.0).
 
